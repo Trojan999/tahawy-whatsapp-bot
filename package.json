@@ -1,9 +1,10 @@
 {
-  "name": "tahawy-whatsapp-bot",
+  "name": "tahawy-unified-bot",
   "version": "1.0.0",
   "main": "index.js",
   "scripts": { "start": "node index.js" },
   "dependencies": {
+    "node-telegram-bot-api": "^0.66.0",
     "whatsapp-web.js": "^1.26.0",
     "qrcode-terminal": "^0.12.0"
   }
