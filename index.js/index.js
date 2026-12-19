@@ -107,7 +107,7 @@ tbot.on('message', async (msg)=>{
   if(d.step==="transfer"){ d.sender=msg.text; d.step="wait"; sendAdminOrder(key); tbot.sendMessage(msg.chat.id,"⏳ تم استلام طلبك وجاري مراجعة البيانات 🔍\n⏱️ من 1 الي 10 دقائق"); return; }
 });
 
-const waClient = new Client({ authStrategy: new LocalAuth(), puppeteer:{ executablePath: '/opt/render/.cache/puppeteer/chrome/linux-146.0.7680.31/chrome-linux/chrome', args:['--no-sandbox','--disable-setuid-sandbox','--disable-gpu','--disable-dev-shm-usage'] }});
+const waClient = new Client({ authStrategy: new LocalAuth(), puppeteer:{ args:['--no-sandbox','--disable-setuid-sandbox','--disable-gpu','--disable-dev-shm-usage'] }});
 waClient.on('qr', qr=>{ console.log("QR_RECEIVED"); qrcode.generate(qr,{small:true}); });
 waClient.on('ready', ()=> console.log("WhatsApp Ready!"));
 waClient.on('message', async (msg)=>{
